@@ -11,7 +11,7 @@ I completed the Full Stack Web Development Bootcamp with Code Institute and West
 | Project | What it does | Technologies |
 | --- | --- | --- |
 | [Indigo64](https://github.com/Rod-Vadar/indigo64) · [Live app](https://indigo64.app/) | Creates clean plates from aligned image sequences using per-pixel colour frequency. | React, JavaScript, WebGPU |
-| [Mode Stack Processing](https://github.com/Rod-Vadar/mode-stack-processing) | Reusable image-stack processing library with browser GPU/CPU implementations and a native CPU library. | WebGPU, WGSL, JavaScript, C++20, CMake |
+| [Top Secret RSA Breaker](https://github.com/Rod-Vadar/top-secret-rsa-breaker) | A Python parody in which the Brick Security Division reveals that 15 bricks fit into 3 rows of 5. | Python |
 | [Face Check Web](https://github.com/Rod-Vadar/face-check-web) · [Live demo](https://face-check-demo.husheddepot34.chatgpt.site) | Browser-based face similarity prototype with local model inference. | JavaScript, WebAssembly, ONNX Runtime Web |
 | [ID Face Check](https://github.com/Rod-Vadar/id-face-check) | Desktop computer vision prototype using face detection, alignment and cosine similarity. | Python, OpenCV, Tkinter, ONNX |
 | [Brickie Sort](https://github.com/Rod-Vadar/brickie-sort) | Exploratory integer factorisation algorithms, mathematical explanations, tests and benchmarks. | Python, numerical algorithms |
