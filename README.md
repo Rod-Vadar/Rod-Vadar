@@ -15,7 +15,7 @@ I completed the Full Stack Web Development Bootcamp with Code Institute and West
 | [Face Check Web](https://github.com/Rod-Vadar/face-check-web) · [Live demo](https://face-check-demo.husheddepot34.chatgpt.site) | Browser-based face similarity prototype with local model inference. | JavaScript, WebAssembly, ONNX Runtime Web |
 | [ID Face Check](https://github.com/Rod-Vadar/id-face-check) | Desktop computer vision prototype using face detection, alignment and cosine similarity. | Python, OpenCV, Tkinter, ONNX |
 | [Brickie Sort](https://github.com/Rod-Vadar/brickie-sort) | Exploratory integer factorisation algorithms, mathematical explanations, tests and benchmarks. | Python, numerical algorithms |
-| [Film Strip Explorer](https://github.com/Rod-Vadar/film-strip-explorer) | Interactive mathematical visualisation of difference-of-squares relationships, generating only the visible range. | Python, Tkinter |
+| [Film Strip Explorer](https://github.com/Rod-Vadar/film-strip-explorer) | Shows how integer factorisation relates to the difference of two squares. Generates only the visible range as you explore. | Python, Tkinter |
 | [Desire](https://desire.me.uk/) | Full-stack web application prototype exploring personalised recommendations from visual feedback. | React, Firebase, TensorFlow.js |
 
 The Face Check applications are research demonstrations, not validated identity-verification or access-control systems. Brickie Sort is exploratory research, not a claim of a faster general factorisation method.
